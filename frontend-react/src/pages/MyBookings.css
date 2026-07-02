@@ -1,0 +1,207 @@
+.mybooking-container {
+
+
+    min-height:100vh;
+
+
+    background:linear-gradient(
+
+        135deg,
+
+        #667eea,
+
+        #764ba2
+
+    );
+
+
+    padding:40px;
+
+
+    text-align:center;
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+.mybooking-container h1 {
+
+
+    font-size:40px;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+.ticket-card {
+
+
+    background:white;
+
+
+    color:black;
+
+
+    width:420px;
+
+
+    margin:25px auto;
+
+
+    padding:30px;
+
+
+    border-radius:20px;
+
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,0.3);
+
+
+}
+
+
+
+
+
+.ticket-card h2 {
+
+
+    color:#667eea;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+
+.ticket-card hr {
+
+
+    border:none;
+
+
+    border-top:1px solid #ddd;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+
+.details p {
+
+
+    background:#f5f5f5;
+
+
+    padding:12px;
+
+
+    border-radius:10px;
+
+
+    font-size:18px;
+
+
+    margin:12px 0;
+
+
+}
+
+
+
+
+
+.details b {
+
+
+    margin-left:5px;
+
+
+}
+
+
+
+
+
+.confirmed {
+
+
+    color:green;
+
+
+    font-weight:bold;
+
+
+    margin-left:10px;
+
+
+}
+
+
+
+
+
+button {
+
+
+    margin-top:30px;
+
+
+    padding:14px 30px;
+
+
+    border:none;
+
+
+    border-radius:30px;
+
+
+    font-size:16px;
+
+
+    cursor:pointer;
+
+
+    background:white;
+
+
+    color:#667eea;
+
+
+    font-weight:bold;
+
+
+}
+
+
+
+button:hover {
+
+
+    transform:scale(1.05);
+
+
+}

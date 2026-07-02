@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# React
+frontend-react/node_modules/
+frontend-react/dist/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
